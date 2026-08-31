@@ -38,3 +38,8 @@ If the scenes are not automatically queued, drag the scenes into the `Scenes in 
 
 * **[Colourblind Effect Unity Plugin](https://projectwilberforce.github.io/colorblind/#installation)** - Used for visual accessibility.
 * **[Enemy Spawn Points Tutorial](https://youtu.be/0qKSWPnuCnE)** - Logic referenced within the codebase for enemy spawning mechanics.
+
+
+## Gameplay Preview
+
+https://github.com/user-attachments/assets/7851c44d-76d8-4cbb-8f78-dcea1c1869d1
